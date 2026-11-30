@@ -75,6 +75,7 @@ Unlike traditional SEO that targets keyword rankings on Google, GEO focuses on:
 |------|---------|-------------|
 | **GetCiteFlow** | [getciteflow.ai](https://www.getciteflow.ai) | 🔥 AI Visibility Scanner + Enterprise brand optimization |
 | EchoRank | [echorank.com](https://echorank.com) | Free GEO checker and AI search visibility toolkit with llms.txt generator & citation gap analysis |
+| HumanShot GEO Probe | [humanshot.dev](https://humanshot.dev/) | Returns ChatGPT web search answers and cited sources from Seoul, Tokyo, or Oregon. [OpenAPI](https://humanshot.dev/openapi.json) for a Solana mainnet x402 API at 0.06 USDC per request. |
 | Profound | [profound.co](https://profound.co) | AI search performance monitoring |
 | Scrunch AI | [scrunchai.com](https://scrunchai.com) | AI content optimization platform |
 | Peec AI | [peec.ai](https://peec.ai) | AI-driven SEO analytics |
