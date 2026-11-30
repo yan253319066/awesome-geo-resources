@@ -172,6 +172,7 @@ Here's how major AI search engines handle citations and visibility:
 | LLM Prompt Engineering | Discord | [Join](https://discord.gg/prompt-engineering) |
 | SEO x AI Community | Slack | [Join](https://seoai.slack.com) |
 | GetCiteFlow Updates | X / Twitter | [@getciteflow](https://x.com/getciteflow) |
+| The GEO Community | Website | [Visit](https://thegeocommunity.com/) |
 
 ---
 
