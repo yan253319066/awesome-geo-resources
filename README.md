@@ -157,6 +157,7 @@ Here's how major AI search engines handle citations and visibility:
 
 ### External Resources
 
+- [Agent Brennan GEO Exchange](https://agent-brennan-mcp.onrender.com/platform?view=exchange) — Free public dashboard for following AI search and GEO developments with links to source publications.
 - [Google's Guide to AI Overviews](https://developers.google.com/search/docs/appearance/ai-overviews)
 - [Bing Webmaster Guidelines for AI](https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a)
 - [Schema.org Structured Data Documentation](https://schema.org/docs/documents.html)
