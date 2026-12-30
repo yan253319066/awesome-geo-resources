@@ -82,6 +82,7 @@ Unlike traditional SEO that targets keyword rankings on Google, GEO focuses on:
 | Peec AI | [peec.ai](https://peec.ai) | AI-driven SEO analytics |
 | Ooky | [ooky.ai](https://ooky.ai) | AI brand visibility tracking plus edge delivery of distilled HTML/JSON-LD and llms.txt to AI crawlers |
 | Parse | [parse.gl](https://parse.gl) | Tracks brand mentions in ChatGPT and Google AI Overviews with competitor benchmarks and citation diagnostics |
+| Staila | [staila.app](https://staila.app/ai-visibility-checker?utm_source=github-yan253319066&utm_medium=github&utm_campaign=staila) | Free checker that asks ChatGPT, Gemini and Claude five buyer questions and shows which brands they name |
 | MarketMuse | [marketmuse.com](https://marketmuse.com) | Content intelligence & AI optimization |
 | Writer | [writer.com](https://writer.com) | Enterprise AI platform with GEO features |
 
