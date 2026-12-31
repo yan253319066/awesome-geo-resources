@@ -86,6 +86,7 @@ Unlike traditional SEO that targets keyword rankings on Google, GEO focuses on:
 | MarketMuse | [marketmuse.com](https://marketmuse.com) | Content intelligence & AI optimization |
 | Verpeak | [verpeak.com](https://verpeak.com) | AI search visibility and citation tracking across 10 engines, remote MCP server, and free no-login AI crawler, llms.txt, and JSON-LD checkers |
 | Writer | [writer.com](https://writer.com) | Enterprise AI platform with GEO features |
+| Google AI Overview Scraper (Apify) | [apify.com](https://apify.com/johnvc/google-ai-overview-api) | Unofficial API and MCP tool that returns Google's AI Overview for a query, with the sources it cites, as JSON |
 
 ### 📊 AI Visibility Scanner
 
