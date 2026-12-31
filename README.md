@@ -84,6 +84,7 @@ Unlike traditional SEO that targets keyword rankings on Google, GEO focuses on:
 | Parse | [parse.gl](https://parse.gl) | Tracks brand mentions in ChatGPT and Google AI Overviews with competitor benchmarks and citation diagnostics |
 | Staila | [staila.app](https://staila.app/ai-visibility-checker?utm_source=github-yan253319066&utm_medium=github&utm_campaign=staila) | Free checker that asks ChatGPT, Gemini and Claude five buyer questions and shows which brands they name |
 | MarketMuse | [marketmuse.com](https://marketmuse.com) | Content intelligence & AI optimization |
+| Verpeak | [verpeak.com](https://verpeak.com) | AI search visibility and citation tracking across 10 engines, remote MCP server, and free no-login AI crawler, llms.txt, and JSON-LD checkers |
 | Writer | [writer.com](https://writer.com) | Enterprise AI platform with GEO features |
 
 ### 📊 AI Visibility Scanner
